@@ -293,7 +293,7 @@ An end-to-end multimodal food intelligence platform powered by Google Gemini 3.8
                   <div>
                     <h4 className="font-bold text-white">Food Safety Spoilage Audit Test</h4>
                     <p className="text-slate-400 mt-0.5">
-                      Switch to "Safety Audit". Select the "Cooked Chicken Breast Day 4" scenario.
+                      Switch to "Safety Audit". Select the "Cooked Paneer Tikka Day 4" scenario.
                       Notice the risk badge (CAUTION), microbiological visual analysis, sensory test checklist, and immediate preservation action.
                     </p>
                   </div>
