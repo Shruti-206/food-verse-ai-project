@@ -41,8 +41,8 @@ export const ChefChat: React.FC<ChefChatProps> = ({
   const [suggestedPrompts, setSuggestedPrompts] = useState<string[]>([
     'How do I fix an oversalted stew?',
     'What can I substitute for heavy cream in pasta?',
-    'How to get crispy salmon skin without sticking?',
-    'What wine or mocktail pairs with roasted salmon?',
+    'How to get crispy paneer tikka without sticking?',
+    'What mocktail pairs with paneer tikka?',
   ]);
   const [speakingMessageId, setSpeakingMessageId] = useState<string | null>(null);
 
