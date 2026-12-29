@@ -19,7 +19,7 @@ import { auditFoodSafetyApi } from '../services/api';
 
 export const SafetyAuditor: React.FC = () => {
   const [selectedImage, setSelectedImage] = useState<string | null>(null);
-  const [foodName, setFoodName] = useState('Leftover Grilled Chicken & Salad');
+  const [foodName, setFoodName] = useState('Leftover Grilled Paneer & Salad');
   const [storageType, setStorageType] = useState('Fridge');
   const [daysStored, setDaysStored] = useState(3);
   const [userObservations, setUserObservations] = useState(
@@ -38,15 +38,15 @@ export const SafetyAuditor: React.FC = () => {
       storage: 'Fridge',
       days: 2,
       obs: 'Brown discoloration on top layer, smells fine and nutty',
-      img: 'https://images.unsplash.com/photo-1525351484163-7529414344d8?auto=format&fit=crop&w=600&q=80',
+      img: 'https://addictedtoallthingspretty.com/wp-content/uploads/2024/11/avocado-toast-vegan-recipe-1731030658.jpg',
     },
     {
-      title: 'Cooked Chicken Breast Day 4',
-      name: 'Roasted Chicken Breast Leftovers',
+      title: 'Cooked Paneer Tikka Day 4',
+      name: 'Grilled Paneer Tikka Leftovers',
       storage: 'Fridge',
       days: 4,
       obs: 'Slightly dry edges, stored in airtight Tupperware',
-      img: 'https://images.unsplash.com/photo-1598103442097-8b74394b95c6?auto=format&fit=crop&w=600&q=80',
+      img: 'https://idyora.com/assets/content/paneer-tikka-bowl.webp',
     },
     {
       title: 'Greek Yogurt 3 Days Past Date',
@@ -252,7 +252,7 @@ export const SafetyAuditor: React.FC = () => {
                 type="text"
                 value={foodName}
                 onChange={(e) => setFoodName(e.target.value)}
-                placeholder="e.g. Cooked salmon, open almond milk, stew"
+                placeholder="e.g. Cooked paneer, open almond milk, stew"
                 className="w-full px-4 py-2.5 rounded-xl bg-slate-950 border border-slate-800 text-xs text-slate-200 focus:outline-none focus:border-amber-500"
               />
             </div>
