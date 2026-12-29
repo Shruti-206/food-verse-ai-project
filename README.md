@@ -101,7 +101,7 @@ Visit **`http://localhost:3000`** in your web browser.
 
 ## 🧪 Live Demo & Testing Checklist
 
-1. **Meal Vision**: Click on any of the demo showcase dishes (e.g., *Wild Salmon Quinoa Bowl*) or upload a food photo. Inspect the calculated macros and click **Log to Daily Diary**.
+1. **Meal Vision**: Click on any of the demo showcase dishes (e.g., *Paneer Tikka Quinoa Power Bowl*) or upload a food photo. Inspect the calculated macros and click **Log to Daily Diary**.
 2. **Smart Fridge**: Switch to **Smart Fridge**, choose a sample fridge or snap your own, click **Generate Recipes**, and launch **Cook in Hands-Free Mode** to experience the step voiceover and timer.
 3. **Safety Audit**: Select a scenario like *Cooked Chicken Breast Day 4* or *Avocado with brown spots* to view microbiological findings and risk levels.
 4. **Chef Verse**: Ask culinary questions or request a quick ingredient substitution.
