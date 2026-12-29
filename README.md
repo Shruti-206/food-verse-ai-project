@@ -1,6 +1,6 @@
 # Food Verse AI — Multimodal Food Intelligence Agent
 
-![Food Verse AI Banner](https://images.unsplash.com/photo-1546069901-ba9599a7e63c?auto=format&fit=crop&w=1200&q=80)
+![Food Verse AI Banner](https://idyora.com/assets/content/paneer-tikka-bowl.webp)
 
 **Food Verse AI** is a multimodal food intelligence platform powered by **Google Gemini 3.8 Flash** and **Gemini 3.8 Flash Lite TTS**. It combines computer vision, nutritional biochemistry, food safety microbiology, and conversational agent intelligence into a seamless, modern culinary experience.
 
