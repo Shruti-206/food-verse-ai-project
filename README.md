@@ -9,7 +9,7 @@
 ## 🌟 Key Capabilities
 
 ### 1. 📸 Multimodal Meal Vision & Calorie/Macro Scanner
-- **Live Camera & Drag-and-Drop Photo Upload**: Snap any plate or choose from curated gourmet presets (Salmon Quinoa Bowl, Sourdough Avocado Toast, Acai Bowl, Greek Salad, Tonkotsu Ramen).
+- **Live Camera & Drag-and-Drop Photo Upload**: Snap any plate or choose from curated gourmet presets (Paneer Tikka Quinoa Bowl, Sourdough Avocado Toast, Acai Bowl, Greek Salad, Mushroom Miso Ramen).
 - **Plate Decomposition**: Detects dish name, cuisine origin, estimated portion weights, and component ingredients.
 - **Nutritional Diagnostics**: Computes total Calories, Protein, Carbohydrates, Fats, Dietary Fiber, Sugars, Sodium, Saturated Fats, and Cholesterol.
 - **Micronutrient & Health Scoring**: Evaluates micronutrients (Iron, Calcium, Vitamin C, Potassium) with % Daily Values, calculates a 0-100 Health Density Score, and estimates Glycemic Index (GI).
