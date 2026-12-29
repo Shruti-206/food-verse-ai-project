@@ -38,7 +38,7 @@ export const FridgeScanner: React.FC<FridgeScannerProps> = ({
 }) => {
   const [selectedImage, setSelectedImage] = useState<string | null>(null);
   const [ingredientTags, setIngredientTags] = useState<string[]>([
-    'Eggs',
+    'Paneer',
     'Baby Spinach',
     'Parmesan Cheese',
     'Cooked Jasmine Rice',
