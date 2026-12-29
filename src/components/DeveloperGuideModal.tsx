@@ -269,7 +269,7 @@ An end-to-end multimodal food intelligence platform powered by Google Gemini 3.8
                   <div>
                     <h4 className="font-bold text-white">Meal Vision Scanner Test</h4>
                     <p className="text-slate-400 mt-0.5">
-                      Click the "Wild Salmon Quinoa & Edamame Bowl" demo dish or upload any meal.
+                      Click the "Paneer Tikka Quinoa Power Bowl" demo dish or upload any meal.
                       Observe the confidence score, macro breakdown, portion weights, health score, and allergen audit.
                       Click "Log to Daily Diary" to trigger the confetti celebration.
                     </p>
